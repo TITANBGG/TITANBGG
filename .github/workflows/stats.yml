@@ -1,0 +1,43 @@
+name: GitHub stats cards
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["assets/gen_stats.py", ".github/workflows/stats.yml"]
+
+permissions:
+  contents: write
+
+# Shares the lock with the other workflows that commit to main.
+concurrency:
+  group: readme-writes
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python assets/gen_stats.py ${{ github.repository_owner }} assets/stats
+
+      - name: Commit & push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets/stats
+          if git commit -m "chore: update stats cards"; then
+            git pull --rebase
+            git push
+          fi

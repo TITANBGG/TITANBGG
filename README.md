@@ -85,15 +85,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TITANBGG&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=22d3ee&line=a78bfa&point=f472b6" width="100%" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TITANBGG&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TITANBGG&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="./assets/stats/stats.svg" width="49%" alt="GitHub stats and contribution streak" />
+  <img src="./assets/stats/languages.svg" width="49%" alt="Most used languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TITANBGG&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="./assets/stats/activity.svg" width="100%" alt="Contribution activity over the last 60 days" />
 </p>
 
 ## 🎬 Latest on YouTube
@@ -116,4 +112,4 @@
   <i>Open to AI / ML engineering roles and research collaborations — say hi on LinkedIn.</i>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a78bfa&height=110&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
