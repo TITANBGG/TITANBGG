@@ -8,6 +8,11 @@ on:
 permissions:
   contents: write
 
+# Both workflows commit to main; run them one at a time to avoid push races.
+concurrency:
+  group: readme-writes
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
