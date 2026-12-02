@@ -104,7 +104,10 @@
 
 ## ✍️ Latest on Medium
 
-<!-- MEDIUM-LIST:START -->
+<!-- MEDIUM-LIST:START -->- [Günümüzde Yapay Zekanın Sosyolojik Tartışmları](https://medium.com/@alinebier138/g%C3%BCn%C3%BCm%C3%BCzde-yapay-zekan%C4%B1n-sosyolojik-tart%C4%B1%C5%9Fmlar%C4%B1-a9996ffa8e9d?source=rss-2bb241ccc39e------2) · <sub>Nov 26, 2026</sub>
+- [Yapay Zekayı Üretmek Yetmez, Türkiye İçin Güvenlik ve Denetim Yol Haritasına İhtiyacımız var.](https://medium.com/@alinebier138/yapay-zekay%C4%B1-%C3%BCretmek-yetmez-t%C3%BCrkiye-i%CC%87%C3%A7in-g%C3%BCvenlik-ve-denetim-yol-haritas%C4%B1na-i%CC%87htiyac%C4%B1m%C4%B1z-var-5f5fa8bbc352?source=rss-2bb241ccc39e------2) · <sub>Sep 22, 2026</sub>
+- [2026: Yapay Zeka Hayalimizden Daha Garip Bir Hale mi Geldi?](https://medium.com/@alinebier138/2026-yapay-zeka-hayalimizden-daha-garip-bir-hale-mi-geldi-d90b3ffe539f?source=rss-2bb241ccc39e------2) · <sub>Sep 21, 2026</sub>
+- [Türkiye’de yazılım sektörü: 2026 verileriyle iş, maaş ve 2031 görünümü](https://medium.com/@alinebier138/t%C3%BCrkiyede-yaz%C4%B1l%C4%B1m-sekt%C3%B6r%C3%BC-2026-verileriyle-i%C5%9F-maa%C5%9F-ve-2031-g%C3%B6r%C3%BCn%C3%BCm%C3%BC-0ea7397446d2?source=rss-2bb241ccc39e------2) · <sub>Aug 7, 2026</sub>
 <!-- MEDIUM-LIST:END -->
 
 <br/>
