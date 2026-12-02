@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="Safety Vision v2.0">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+    <clipPath id="vis"><rect x="12" y="12" width="140" height="196" rx="10"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="479" height="219" rx="14" fill="url(#cbg)" stroke="#30363d"/>
+  <rect x="0.5" y="18" width="3" height="184" rx="1.5" fill="url(#acc)"/>
+  <rect x="12" y="12" width="140" height="196" rx="10" fill="#0a0f1a" stroke="#1f2937"/>
+  <circle cx="82" cy="110" r="80" fill="url(#glow)"/>
+  <g clip-path="url(#vis)">
+    <defs><pattern id="haz" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="5" height="10" fill="#fbbf24"/><rect x="5" width="5" height="10" fill="#1c1303"/></pattern></defs>
+    <g fill="none" stroke="#ef4444" stroke-dasharray="4 4">
+      <circle cx="118" cy="86" r="30" stroke-opacity="0.8"/><circle cx="118" cy="86" r="48" stroke-opacity="0.5"/><circle cx="118" cy="86" r="66" stroke-opacity="0.3"/>
+      <animate attributeName="opacity" values="0.35;0.35;1;0.35" keyTimes="0;0.7;0.72;0.85" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <rect x="98" y="66" width="40" height="40" rx="4" fill="url(#haz)" opacity="0.9"/>
+    <g color="#34d399">
+      <animate attributeName="color" values="#34d399;#fbbf24;#fb923c;#ef4444;#34d399" keyTimes="0;0.25;0.5;0.7;0.85" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      <g transform="translate(40 170)">
+        <animateTransform attributeName="transform" type="translate" values="40 170;54 152;68 136;82 120;82 120;40 170" keyTimes="0;0.25;0.5;0.7;0.85;1" dur="8s" repeatCount="indefinite"/>
+        <g stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="currentColor"><path d="M0 30 L-14 0 L-16 -24 M0 30 L-5 -4 L-6 -30 M0 30 L4 -4 L4 -29 M0 30 L13 0 L14 -22 M0 30 L-18 18 L-28 4" fill="none"/><circle cx="0" cy="30" r="2.6" stroke="none"/><circle cx="-14" cy="0" r="2.6" stroke="none"/><circle cx="-16" cy="-24" r="2.6" stroke="none"/><circle cx="-5" cy="-4" r="2.6" stroke="none"/><circle cx="-6" cy="-30" r="2.6" stroke="none"/><circle cx="4" cy="-4" r="2.6" stroke="none"/><circle cx="4" cy="-29" r="2.6" stroke="none"/><circle cx="13" cy="0" r="2.6" stroke="none"/><circle cx="14" cy="-22" r="2.6" stroke="none"/><circle cx="-18" cy="18" r="2.6" stroke="none"/><circle cx="-28" cy="4" r="2.6" stroke="none"/></g>
+      </g>
+    </g>
+    <text x="22" y="34" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#34d399" opacity="0">SAFE<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.25;0.85" calcMode="discrete" dur="8s" repeatCount="indefinite"/></text>
+    <text x="22" y="34" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#fbbf24" opacity="0">WARNING<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;0.5" calcMode="discrete" dur="8s" repeatCount="indefinite"/></text>
+    <text x="22" y="34" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#fb923c" opacity="0">DANGER<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;0.7" calcMode="discrete" dur="8s" repeatCount="indefinite"/></text>
+    <text x="22" y="34" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#ef4444" opacity="0">CRITICAL<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7;0.85" calcMode="discrete" dur="8s" repeatCount="indefinite"/></text></g>
+  <text x="168" y="48" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">Safety Vision v2.0</text>
+  <text x="168" y="80" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">Real-time hand/wrist proximity detection</text><text x="168" y="99" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">around industrial machines, with a 4-level</text><text x="168" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">SAFE → CRITICAL alert state machine.</text>
+  <rect x="168" y="131" width="83" height="20" rx="4" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.6"/>
+  <text x="177" y="145" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#fbbf24">REAL-TIME</text>
+  <rect x="168" y="172" width="56" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="196.1" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">YOLOv8</text><rect x="230.2" y="172" width="56" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="258.3" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">OpenCV</text><rect x="292.4" y="172" width="56" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="320.5" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">Python</text>
+</svg>

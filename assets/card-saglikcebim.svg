@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="SağlıkCebim">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f472b6" stop-opacity="0.22"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+    <clipPath id="vis"><rect x="12" y="12" width="140" height="196" rx="10"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="479" height="219" rx="14" fill="url(#cbg)" stroke="#30363d"/>
+  <rect x="0.5" y="18" width="3" height="184" rx="1.5" fill="url(#acc)"/>
+  <rect x="12" y="12" width="140" height="196" rx="10" fill="#0a0f1a" stroke="#1f2937"/>
+  <circle cx="82" cy="110" r="80" fill="url(#glow)"/>
+  <g clip-path="url(#vis)">
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 118 H48 L54 118 L60 104 L66 118 L74 118 L80 64 L88 160 L95 98 L101 118 L112 118 L118 110 L126 118 H152" stroke="#3b1d2e" stroke-width="2"/>
+      <path d="M14 118 H48 L54 118 L60 104 L66 118 L74 118 L80 64 L88 160 L95 98 L101 118 L112 118 L118 110 L126 118 H152" stroke="#f472b6" stroke-width="2.6" pathLength="100" stroke-dasharray="34 66" stroke-dashoffset="100">
+        <animate attributeName="stroke-dashoffset" values="100;0" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <circle r="4" fill="#fff"><animateMotion dur="1.8s" repeatCount="indefinite" path="M14 118 H48 L54 118 L60 104 L66 118 L74 118 L80 64 L88 160 L95 98 L101 118 L112 118 L118 110 L126 118 H152"/></circle>
+    <g transform="translate(66 34)" fill="#f472b6">
+      <rect x="6" y="0" width="8" height="20" rx="2"/><rect x="0" y="6" width="20" height="8" rx="2"/>
+      <animateTransform attributeName="transform" type="scale" additive="sum" values="1;1.12;1" dur="0.9s" repeatCount="indefinite"/>
+    </g>
+    <text x="82" y="190" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" fill="#9ca3af">clinical · TR</text></g>
+  <text x="168" y="48" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">SağlıkCebim</text>
+  <text x="168" y="80" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">Turkish multimodal clinical decision support:</text><text x="168" y="99" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">X-ray + Grad-CAM, multi-agent Llama 3, PubMed,</text><text x="168" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">and a lab-report parser for 9 Turkish formats.</text>
+  <rect x="168" y="131" width="140" height="20" rx="4" fill="#f472b6" fill-opacity="0.14" stroke="#f472b6" stroke-opacity="0.6"/>
+  <text x="177" y="145" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#f472b6">BEST THESIS AWARD</text>
+  <rect x="168" y="172" width="63" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="199.4" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">FastAPI</text><rect x="236.9" y="172" width="50" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="261.6" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">React</text><rect x="292.4" y="172" width="96" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="340.6" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">DenseNet-121</text><rect x="394.79999999999995" y="172" width="56" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="422.9" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">Ollama</text>
+</svg>

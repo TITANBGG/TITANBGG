@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="Chest X-ray Diagnosis">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <clipPath id="vis"><rect x="12" y="12" width="140" height="196" rx="10"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="479" height="219" rx="14" fill="url(#cbg)" stroke="#30363d"/>
+  <rect x="0.5" y="18" width="3" height="184" rx="1.5" fill="url(#acc)"/>
+  <rect x="12" y="12" width="140" height="196" rx="10" fill="#0a0f1a" stroke="#1f2937"/>
+  <circle cx="82" cy="110" r="80" fill="url(#glow)"/>
+  <g clip-path="url(#vis)">
+    <defs><radialGradient id="cam" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ef4444" stop-opacity="0.95"/><stop offset="0.45" stop-color="#f59e0b" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs>
+    <line x1="82" y1="40" x2="82" y2="180" stroke="#1e3a4a" stroke-width="5" stroke-dasharray="6 3"/>
+    <path d="M76 52 C46 54 36 100 38 150 C40 172 62 176 76 164 Z" fill="#0e2a35" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.6"/>
+    <path d="M88 52 C118 54 128 100 126 150 C124 172 102 176 88 164 Z" fill="#0e2a35" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.6"/>
+    <circle cx="106" cy="128" r="24" fill="url(#cam)">
+      <animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="20" y="40" width="124" height="2" fill="#22d3ee" opacity="0.9">
+      <animate attributeName="y" values="40;178;40" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="82" y="200" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" fill="#9ca3af">Grad-CAM</text></g>
+  <text x="168" y="48" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">Chest X-ray Diagnosis</text>
+  <text x="168" y="80" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">Fuses the X-ray image with clinical text</text><text x="168" y="99" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">for multimodal diagnosis.</text><text x="168" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9ca3af">Paper accepted at FET'26.</text>
+  <rect x="168" y="131" width="119" height="20" rx="4" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.6"/>
+  <text x="177" y="145" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#22d3ee">ROC-AUC 0.9948</text>
+  <rect x="168" y="172" width="70" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="202.8" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">ViT-B/16</text><rect x="243.6" y="172" width="96" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="291.8" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">ClinicalBERT</text><rect x="346.0" y="172" width="63" height="22" rx="11" fill="#0b1220" stroke="#30363d"/><text x="377.4" y="187" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" fill="#e6edf3">PyTorch</text>
+</svg>

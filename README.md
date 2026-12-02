@@ -1,21 +1,117 @@
-# 💫 About Me:
-About Me :<br><br>🔭 I’m currently working on<br>AI-powered projects such as fatigue detection with YOLOv5 + LSTM and a smart agriculture app for Teknofest.<br><br>🤝 I’m looking to collaborate on<br>Open-source AI projects, computer vision solutions, and innovative software applications.<br><br>🧠 I’m looking for help with<br>Improving model efficiency, scaling AI systems, and contributing to impactful research.<br><br>🌱 I’m currently learning<br>Advanced deep learning techniques, Next.js for modern web apps, and large-scale system optimization.<br><br>💬 Ask me about<br>Artificial Intelligence, Machine Learning, Python development, and software engineering practices.<br><br>⚡ Fun fact<br>I once built a chatbot during an internship that is still being used today 🚀
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Ali Nebi ER — Applied AI · Computer Vision · Multimodal Deep Learning" />
+</p>
 
+<p align="center">
+  <a href="https://linkedin.com/in/alinebier"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@alinebier138"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.youtube.com/@ikimuhendisTilde"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://instagram.com/alinebierr"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://stackoverflow.com/users/19941039"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="mailto:alinebier138@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@alinebierr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/alinebier/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@alinebier138) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19941039) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@alinebier) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alinebier138@gmail.com) 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=TITANBGG&style=flat-square&color=22d3ee&label=profile+views" alt="Profile views" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=TITANBGG&theme=one_dark_pro&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=TITANBGG&theme=one_dark_pro&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TITANBGG&theme=one_dark_pro&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=TITANBGG&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="whoami: Ali Nebi ER, final-year Computer Engineering student at Fırat University working on applied AI" />
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=TITANBGG&icon=0&color=4)](https://visitcount.itsvg.in)
+## 🚀 Featured work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="./assets/card-saglikcebim.svg" width="49%" alt="SağlıkCebim — Turkish multimodal clinical decision support" />
+  <img src="./assets/card-xray.svg" width="49%" alt="Multimodal chest X-ray diagnosis — ROC-AUC 0.9948, FET'26" />
+</p>
+<p align="center">
+  <img src="./assets/card-agroscan.svg" width="49%" alt="AgroScan AI — plant disease detection, TEKNOFEST finalist" />
+  <img src="./assets/card-gateway.svg" width="49%" alt="LLM Gateway — difficulty-based routing and Turkish semantic cache" />
+</p>
+<p align="center">
+  <img src="./assets/card-safety.svg" width="49%" alt="Safety Vision v2.0 — real-time hand proximity detection" />
+  <img src="./assets/card-elbis.svg" width="49%" alt="ELBIS — live conflict monitoring map" />
+</p>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+- **MicrosoftJrSLM** — fully local small language model pipeline for company documents, fine-tuned with LoRA/QLoRA (HuggingFace · PEFT · Ollama · FastAPI)
+- **Afet Durum Analizi** — Turkish disaster tweet classification with BERTurk, 98.7% binary / 97.5% multi-class accuracy, plus a C# WPF dashboard
+- **Zoom → Discord meeting bot** — FastAPI + n8n + Claude API pipeline that turns Zoom transcripts into Discord summaries (built at FloLabs)
+- **Driver Drowsiness Detection** — fatigue detection with YOLOv5 + LSTM
+- **E-Sınıf** — AI-supported education management system
+
+</details>
+
+## 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,docker,postgres&theme=dark" alt="AI and backend stack" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,azure,linux,git,react,go,java,cs&theme=dark" alt="Cloud, tooling and languages" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+</p>
+
+## 🏆 Highlights
+
+| | |
+|---|---|
+| 🎓 **Best Thesis Award** — Fırat University CompEng | 📝 **FET'26** — multimodal chest X-ray paper accepted |
+| 🚀 **TEKNOFEST finalist** — AgroScan AI & YTU YODA | 🎯 **Türk Telekom AI Camp** — 1 of 20 from 10,000+ applicants |
+| 🌱 **YetGen Leadership Fellow** — mentored 1,200+ young people | 🤝 Founding team member of **Yıldız Yapay Zeka** |
+| 💡 **Microsoft AI Innovators Program** | 🧠 **Google AI & Technology Academy** · **42 Kocaeli** |
+
+## 📈 GitHub activity
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TITANBGG/TITANBGG/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TITANBGG/TITANBGG/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/TITANBGG/TITANBGG/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TITANBGG&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=22d3ee&line=a78bfa&point=f472b6" width="100%" alt="Contribution activity graph" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TITANBGG&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TITANBGG&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=TITANBGG&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+## 🎬 Latest on YouTube
+
+<p align="center">
+<!-- YOUTUBE-LIST:START -->
+<!-- YOUTUBE-LIST:END -->
+</p>
+
+## ✍️ Latest on Medium
+
+<!-- MEDIUM-LIST:START -->
+<!-- MEDIUM-LIST:END -->
+
+<br/>
+
+<p align="center">
+  <i>Open to AI / ML engineering roles and research collaborations — say hi on LinkedIn.</i>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a78bfa&height=110&section=footer" width="100%" alt="" />

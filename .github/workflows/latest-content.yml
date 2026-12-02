@@ -1,0 +1,37 @@
+name: Latest YouTube videos & Medium posts
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Latest YouTube videos (@ikimuhendisTilde)
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: "YOUTUBE-LIST"
+          feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCyOAVQGuFBXWsWompAVQyUw"
+          custom_tags: "videoId/yt:videoId/"
+          max_post_count: 3
+          date_format: "mmm d, yyyy"
+          template: '<a href="$url"><img width="32%" src="https://img.youtube.com/vi/$videoId/hqdefault.jpg" alt="$title" title="$title"></a> '
+          commit_message: "chore: update latest YouTube videos"
+
+      - name: Latest Medium posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: "MEDIUM-LIST"
+          feed_list: "https://medium.com/feed/@alinebier138"
+          max_post_count: 4
+          date_format: "mmm d, yyyy"
+          template: "- [$title]($url) · <sub>$date</sub>$newline"
+          commit_message: "chore: update latest Medium posts"
