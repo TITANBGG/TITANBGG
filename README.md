@@ -99,8 +99,7 @@
 ## 🎬 Latest on YouTube
 
 <p align="center">
-<!-- YOUTUBE-LIST:START -->
-<!-- YOUTUBE-LIST:END -->
+<!-- YOUTUBE-LIST:START --><a href="https://www.youtube.com/watch?v=kCsDDWviE0k"><img width="32%" src="https://img.youtube.com/vi/kCsDDWviE0k/hqdefault.jpg" alt="Yapay Zeka Bilimi Yeniden Yazıyor: Riemann Hipotezinden Süper Zekaya" title="Yapay Zeka Bilimi Yeniden Yazıyor: Riemann Hipotezinden Süper Zekaya"></a><a href="https://www.youtube.com/watch?v=4KghQIWaQUg"><img width="32%" src="https://img.youtube.com/vi/4KghQIWaQUg/hqdefault.jpg" alt="ChatGPT&#39;deki &quot;T&quot; Ne Demek? Transformer Mimarisi Sıfırdan" title="ChatGPT&#39;deki &quot;T&quot; Ne Demek? Transformer Mimarisi Sıfırdan"></a><a href="https://www.youtube.com/watch?v=whs38yleRGE"><img width="32%" src="https://img.youtube.com/vi/whs38yleRGE/hqdefault.jpg" alt="Yapay Zekayı Kuran Adam Neden Ondan Korkuyor? | Geoffrey Hinton" title="Yapay Zekayı Kuran Adam Neden Ondan Korkuyor? | Geoffrey Hinton"></a><!-- YOUTUBE-LIST:END -->
 </p>
 
 ## ✍️ Latest on Medium
